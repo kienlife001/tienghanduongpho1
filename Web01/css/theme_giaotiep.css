@@ -1,0 +1,99 @@
+/* ======== THEME 1: Tiếng Hàn Giao Tiếp ======== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  max-width: 1200px;       /* giới hạn chiều rộng */
+  margin: 0 auto;           /* căn giữa màn hình */
+  background-color: #fff;
+  padding: 12px 20px;       /* giảm padding 2 bên */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.nav-left .logo-text {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #0066cc;
+}
+
+.nav-right {
+  display: flex;
+  gap: 20px;               /* khoảng cách giữa các link */
+  flex-wrap: wrap;          /* cho phép xuống dòng nếu màn hình nhỏ */
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-right a:hover {
+  color: #0066cc;
+}
+
+header {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("../banner_giaotiep.jpg") center/cover no-repeat;
+}
+
+.benefit h3 {
+  color: #0066cc;
+}
+
+.contact a {
+  background: #1877f2;
+  color: white;
+}
+.contact a:hover {
+  background: #1258b0;
+}
+.btn-home {
+  background: #555;
+}
+.btn-home:hover {
+  background: #333;
+}
+
+.intro-text {
+  background: #ffffffcc;       /* nền trắng mờ nhẹ */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  line-height: 1.8;
+  font-size: 1.1rem;
+  margin-top: 20px;
+}
+
+
+.intro-text p {
+  margin-bottom: 15px;
+}
+
+.intro-text ul {
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+
+.intro-text li {
+  margin-bottom: 8px;
+}
+
+.intro-text strong {
+  color: #0066cc;  /* highlight chữ quan trọng */
+}
+
+.intro-text .section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+

@@ -1,0 +1,237 @@
+/* 🌾 LOFI COZY CHILL THEME */
+body {
+  background: #f2ede4 url('../images/lofi-bg-texture.jpg') center/cover no-repeat fixed;
+  font-family: "Noto Serif KR", "Noto Sans KR", serif;
+  color: #3b2f2f;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+html {
+  font-size: clamp(12px, 2vw, 22px);
+}
+
+/* ---------------- HEADER ---------------- */
+.header-logos {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 2vh 0;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1vw;
+  flex-wrap: wrap;
+}
+
+.logo {
+  height: 4vh;
+  width: auto;
+  max-width: 15vw;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.main-logo {
+  height: 12vh;
+  max-width: 25vw;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- MAIN ---------------- */
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* GRID chứa 2 card lớn */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+/* CARD LỚN */
+.card1, .card2, .card3 {
+  position: relative;
+  flex: 1 1 300px;   /* Chiều rộng linh hoạt, có thể co nhỏ */
+  height: 280px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  max-width: 360px;  /* Không quá to khi màn hình rộng */
+}
+
+.card1 { background-image: url('../images/card1.jpg'); }
+.card2 { background-image: url('../images/card2.jpg'); }
+.card3 { background-image: url('../images/card3.jpg'); }
+
+
+.card1:hover, .card2:hover, .card3:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+/* Overlay chữ */
+
+.overlay-text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(60, 40, 30, 0.45);
+  backdrop-filter: blur(6px);
+  padding: 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 16px 16px;
+}
+
+/* Dòng tiêu đề chính */
+.main-text {
+  font-size: 1.3rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0px; /* tạo khoảng cách với dòng dưới */
+  text-decoration: none;  /* bỏ gạch chân */
+}
+
+/* Dòng chú thích */
+.sub-text {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #f0e4d8;
+  opacity: 0.9;
+  display: block;
+  line-height: 1.4;
+  
+}
+
+
+/* ---------------- CTA ---------------- */
+.cta-section {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.cta-text-custom {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 1.2vw;
+  line-height: 1.4;
+  color: white;
+  text-shadow:
+    1px 1px 2px rgba(0,0,0,0.7),
+    -1px 1px 2px rgba(0,0,0,0.7),
+    0px 0px 4px rgba(0,0,0,0.5);
+}
+
+.cta-text-custom .cta-bold {
+  font-weight: 700;
+  display: block;
+  margin-top: 5px;
+}
+
+.cta-icons {
+  display: flex;
+  justify-content: center;
+  gap: clamp(20px, 3vw, 50px);
+  margin-top: 20px;
+}
+
+.cta-icons img {
+  width: clamp(30px, 4vw, 50px);
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.cta-icons img:hover {
+  transform: scale(1.2);
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+  background-color: #f0f0f0;
+  text-align: center;
+  padding: 6px;
+  font-size: 14px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+
+  /* Logo */
+  .logo-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 6vw;
+  }
+
+  .logo {
+    height: 35px;
+    max-width: 25%;
+  }
+
+  .main-logo {
+    height: 50px;
+    max-width: 40%;
+  }
+
+  /* Card */
+
+
+  .card1, .card2,.card3 {
+    flex: 1 1 90%;
+    max-width: 400px;
+    height: 200px;
+    margin: 0 auto;
+  }
+  
+
+  .main-text { font-size: 1.3rem; }
+  .sub-text  { font-size: 1rem; }
+
+  .cta-text-custom {
+    font-size: 15px;
+    margin-top: 20px;
+  }
+
+  .cta-icons img {
+    width: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card1, .card2, .card3 {
+    width: 95%;
+    height: 180px;
+  }
+  .cta-text-custom {
+    font-size: 13px;
+  }
+}
